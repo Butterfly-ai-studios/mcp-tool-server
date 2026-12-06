@@ -1,3 +1,5 @@
+![MCP Tool Server](banner.png)
+
 # mcp-tool-server
 
 **A Model Context Protocol (MCP) server written from scratch in pure Python — no SDK — so the protocol itself stays readable end to end.**
